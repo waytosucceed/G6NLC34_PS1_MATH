@@ -1,0 +1,218 @@
+{
+  "heading": "Identifying Coordinates",
+  "topics": [
+    {
+        "heading": "Identifying Coordinates",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is the y-coordinate of the Camera?"],
+    "options": [
+      { "text": "–4" },
+      { "text": "4" },
+      { "text": "–3" },
+      { "text": "0" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which object lies on the x-axis?"],
+    "options": [
+      { "text": "Laptop" },
+      { "text": "Cup" },
+      { "text": "Pencil Case" },
+      { "text": "Camera" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which object has a negative x and negative y-coordinate?"],
+    "options": [
+      { "text": "Camera" },
+      { "text": "Laptop" },
+      { "text": "Cup" },
+      { "text": "Pencil Case" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["Look at Point A on the grid. Which of the following is the correct coordinate format for the point?"],
+    "options": [
+      { "text": "(−5 4)" },
+      { "text": "−5, 4" },
+      { "text": "(−5, 4)" },
+      { "text": "(x−5, y4)" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which of the following correctly represents point B?"],
+    "options": [
+      { "text": "(5)" },
+      { "text": "5, 0" },
+      { "text": "(x5, y0)" },
+      { "text": "(5, 0)" }
+    ],
+    "answer": 3,
+    "image":"./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["Locate the Library."],
+    "options": [
+      { "text": "(2, -5)" },
+      { "text": "(-5, 2)" },
+      { "text": "(5, -2)" },
+      { "text": "(-2, 5)" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["Where is the Pizza Shop located?"],
+    "options": [
+      { "text": "(-4, -1)" },
+      { "text": "(-1, -4)" },
+      { "text": "(4, -1)" },
+      { "text": "(-4, 1)" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["Find the location of the Bus Stop."],
+    "options": [
+      { "text": "(2, 3)" },
+      { "text": "(-2, -3)" },
+      { "text": "(-2, 3)" },
+      { "text": "(2, -3)" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["Where is the Pharmacy on the grid?"],
+    "options": [
+      { "text": "(0, -4)" },
+      { "text": "(-4, 0)" },
+      { "text": "(0, 4)" },
+      { "text": "(4, 0)" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which alphabet is in the second quadrant?"],
+    "options": [
+      { "text": "A" },
+      { "text": "B" },
+      { "text": "C" },
+      { "text": "D" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["Which point is in the fourth quadrant?"],
+    "options": [
+      { "text": "A" },
+      { "text": "B" },
+      { "text": "C" },
+      { "text": "D" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["Which alphabet is in the first quadrant?"],
+    "options": [
+      { "text": "A" },
+      { "text": "B" },
+      { "text": "C" },
+      { "text": "D" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["Which point is in the third quadrant?"],
+    "options": [
+      { "text": "A" },
+      { "text": "B" },
+      { "text": "C" },
+      { "text": "D" }
+    ],
+    "answer": 3,
+    "image":"./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which of the given 4 points has the coordinates (-2,-2)?<br>______"],
+    "input": [""],
+    "answer": ["z"],
+    "image":"./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["Which of the given 4 points lie on the x-axis?<br>______"],
+    "input": [""],
+    "answer": ["x"],
+    "image":"./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["Which of the given 4 points has the coordinates (0,2)?<br>______"],
+    "input": [""],
+    "answer": ["w"],
+    "image":"./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 17,
+    "question": ["What are the coordinates of vertex A of the triangle?<br>Coordinates of A = (______,______)"],
+    "input": ["",""],
+    "answer": ["1","-2"],
+    "image":"./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 18,
+    "question": ["What are the coordinates of point C of the rectangle?<br>Coordinates of C = (______,______)"],
+    "input": ["",""],
+    "answer": ["5","4"],
+    "image":"./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 19,
+    "question": ["What are the coordinates of vertex D of the square?<br>Coordinates of D = (______,______)"],
+    "input": ["",""],
+    "answer": ["-2","1"],
+    "image":"./assests/images/question/16.png"
+  },
+  {
+    "questionNo": 20,
+    "question": ["What are the coordinates of vertex A of the parallelogram?<br>Coordinates of A = (______,______)"],
+    "input": ["",""],
+    "answer": ["0","0"],
+    "image":"./assests/images/question/17.png"
+  }
+]
+
+
+
+      }
+  ]
+}
